@@ -11,3 +11,7 @@ links.forEach((link, index) => {
         indicator.style.left = `calc(${pos}% + 5px)`;
     });
 });
+
+const track = document.querySelector('.services-track');
+document.querySelector('.next').onclick = () => track.scrollLeft += 300;
+document.querySelector('.prev').onclick = () => track.scrollLeft -= 300;

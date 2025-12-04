@@ -12,6 +12,14 @@
     font-style: normal;
 }
 
+@font-face {
+    font-family: 'Tango';
+    src: url('../fonts/Tango.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
 .bg-image {
     position: fixed;
     top: 0;
@@ -24,7 +32,7 @@
 
 body {
     margin: 0;
-    font-family: 'Poppins', sans-serif;
+    font-family: 'Tango', sans-serif;
     color: #333;
 }
 
@@ -40,8 +48,7 @@ body {
     top: 25px;
     left: 50%;
     transform: translateX(-50%);
-    width: 30%;
-    min-width: 350px;
+    width: 550px;
     background: white;
     padding: 6px;
     border-radius: 50px;
@@ -108,9 +115,9 @@ body {
 
 .hero-section {
     width: 100%;
-    height: 100vh;
+    height: 80vh;
     display: flex;
-    align-items: center;
+    align-items: end;
     justify-content: center;
     position: relative;
     background: url('../images/flores.jpg') center/cover no-repeat;
@@ -191,14 +198,9 @@ body {
 
 
 .section {
-    padding: 80px 0;
+    padding: 60px 0;
 }
 
-.section h2 {
-    font-size: 34px;
-    margin-bottom: 40px;
-    text-align: center;
-}
 
 .grid-products {
     display: grid;
@@ -246,4 +248,194 @@ body {
         width: 95%;
         padding: 14px 20px;
     }
+}
+
+/* =====================
+    TITULOS SECCIONES
+===================== */
+.section-title {
+    font-family: 'Tango';
+    font-size: 24px;
+    color: #b12e7b;
+    text-align: center;
+    margin-bottom: 60px;
+    letter-spacing: 1px;
+}
+
+
+/* =====================
+    PRODUCTOS
+===================== */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 35px;
+    padding: 20px 0;
+}
+
+.product-card {
+    background: #ffffff;
+    border-radius: 25px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.10);
+    transition: 0.3s ease;
+    transform: translateY(0);
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 12px 35px rgba(0, 0, 0, 0.18);
+}
+
+.product-img {
+    width: 100%;
+    border-radius: 20px;
+    margin-bottom: 18px;
+}
+
+.btn-producto {
+    background: #ff68a6;
+    color: white;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.25s;
+}
+
+.btn-producto:hover {
+    background: #cc2e7a;
+}
+
+
+/* =====================
+    SERVICIOS
+===================== */
+/* ===== CARRUSEL SERVICIOS ===== */
+.services-carousel {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.services-track {
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    gap: 25px;
+    padding: 30px 10px;
+}
+
+.services-track::-webkit-scrollbar {
+    display: none;
+}
+
+/* ===== TARJETAS VERTICALES ===== */
+.service-card-vertical {
+    min-width: 270px;
+    max-width: 270px;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0px 10px 22px rgba(0, 0, 0, 0.12);
+    transition: .3s;
+}
+
+.service-card-vertical:hover {
+    transform: translateY(-6px);
+    box-shadow: 0px 15px 35px rgba(0, 0, 0, 0.18);
+}
+
+/* Imagen con rosa fuerte desde el inicio */
+.service-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+
+    /* tono rosa notorio y estilizado */
+    filter: brightness(82%) saturate(165%) sepia(52%) hue-rotate(-20deg);
+    transition: .45s ease;
+}
+
+/* Hover → imagen más clara, menos rosa, más natural */
+.service-card-vertical:hover .service-img {
+    filter: brightness(0%) saturate(0%) sepia(0%) hue-rotate(-10deg);
+}
+
+
+
+/* Texto */
+.service-card-vertical h3 {
+    font-size: 20px;
+    margin-top: 12px;
+    color: #b12e7b;
+    font-weight: 600;
+}
+
+.service-card-vertical p {
+    font-size: 15px;
+    padding: 0 15px 18px;
+    color: #5c5c5c;
+}
+
+/* ===== FLECHAS CARRUSEL ===== */
+.slide-btn {
+    background: white;
+    border: none;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.18);
+    font-size: 18px;
+    cursor: pointer;
+    transition: .25s;
+}
+
+.slide-btn:hover {
+    background: #ffd6e7;
+    color: #b12e7b;
+}
+
+
+
+
+/* =====================
+    CONTACTO
+===================== */
+.contact-form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #e8e8e8;
+    font-size: 16px;
+    outline: none;
+}
+
+.contact-form button {
+    background: #ff68a6;
+    color: #fff;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.25s;
+}
+
+.contact-form button:hover {
+    background: #cc2e7a;
 }

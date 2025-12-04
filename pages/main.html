@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Florería Bella</title>
     <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 
 <body>
@@ -49,25 +50,104 @@
 
     <main class="content-wrapper">
 
-        <section id="productos" class="section">
-            <h2>Nuestros Productos</h2>
+        <!-- 🌷 PRODUCTOS DESTACADOS -->
+        <section id="productos" class="section productos">
+            <h2 class="section-title">Nuestros Productos</h2>
 
-            <div class="grid-products">
-                <div class="card">Flor 1</div>
-                <div class="card">Flor 2</div>
-                <div class="card">Flor 3</div>
-                <div class="card">Flor 4</div>
+            <div class="products-grid">
+
+                <div class="product-card">
+                    <img src="../images/ramo.jpg" alt="Ramo Rosas" class="product-img">
+                    <h3>Ramo de Rosas</h3>
+                    <p>Perfecto para ocasiones especiales.</p>
+                    <button class="btn-producto">Ver más</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="../images/producto2.jpg" alt="Bouquet Peonias" class="product-img">
+                    <h3>Bouquet Peonias</h3>
+                    <p>Elegante y sofisticado.</p>
+                    <button class="btn-producto">Ver más</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="../images/producto3.jpg" alt="Arreglo Premium" class="product-img">
+                    <h3>Arreglo Premium</h3>
+                    <p>Flores exclusivas y diseño único.</p>
+                    <button class="btn-producto">Ver más</button>
+                </div>
+
+                <div class="product-card">
+                    <img src="../images/producto4.jpg" alt="Caja Floral" class="product-img">
+                    <h3>Caja Floral</h3>
+                    <p>Ideal para sorprender con estilo.</p>
+                    <button class="btn-producto">Ver más</button>
+                </div>
+
             </div>
         </section>
 
-        <section id="servicios" class="section">
-            <h2>Servicios</h2>
-            <p>Decoración de eventos, arreglos express, y más.</p>
+
+        <!-- 💐 SERVICIOS / CARRUSEL -->
+        <section id="servicios" class="section servicios">
+            <h2 class="section-title">Servicios</h2>
+
+            <div class="services-carousel">
+
+                <!-- Flecha izquierda -->
+                <button class="slide-btn prev"><i class="fa-solid fa-chevron-left"></i></button>
+
+                <div class="services-track">
+
+                    <div class="service-card-vertical">
+                        <img src="../images/evento.png" class="service-img" alt="">
+                        <h3>Eventos y Bodas</h3>
+                        <p>Decoración floral completa para momentos inolvidables.</p>
+                    </div>
+
+                    <div class="service-card-vertical">
+                        <img src="../images/express.jpg" class="service-img" alt="">
+                        <h3>Entrega Express</h3>
+                        <p>Flores a domicilio en menos de 2 horas.</p>
+                    </div>
+
+                    <div class="service-card-vertical">
+                        <img src="../images/ramo.jpg" class="service-img" alt="">
+                        <h3>Ramos Personalizados</h3>
+                        <p>Diseños exclusivos, hechos a medida.</p>
+                    </div>
+
+                    <div class="service-card-vertical">
+                        <img src="../images/evento.png" class="service-img" alt="">
+                        <h3>Eventos Corporativos</h3>
+                        <p>Arreglos elegantes para empresas y reuniones.</p>
+                    </div>
+
+                    <div class="service-card-vertical">
+                        <img src="../images/premiun.png" class="service-img" alt="">
+                        <h3>Arreglos Premium</h3>
+                        <p>Las flores más exclusivas del mercado.</p>
+                    </div>
+
+                </div>
+
+                <!-- Flecha derecha -->
+                <button class="slide-btn next"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
         </section>
 
-        <section id="contacto" class="section">
-            <h2>Contacto</h2>
-            <p>Escríbenos para pedidos personalizados.</p>
+
+
+        <!-- 📩 CONTACTO -->
+        <section id="contacto" class="section contacto">
+            <h2 class="section-title">Contacto</h2>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Tu nombre">
+                <input type="email" placeholder="Correo electrónico">
+                <textarea placeholder="Tu mensaje"></textarea>
+                <button class="btn-enviar">Enviar Mensaje</button>
+            </form>
         </section>
 
     </main>
